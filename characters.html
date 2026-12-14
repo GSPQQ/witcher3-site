@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Главные персонажи игры Ведьмак 3: Дикая Охота — Геральт, Цири, Йеннифэр, Трисс">
+    <meta name="keywords" content="Геральт, Цири, Йеннифэр, Трисс, Ведьмак персонажи">
+    <meta name="author" content="Артем Лазарев">
+    <title>Персонажи — Ведьмак 3</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+    <header>
+        <a class="brand" href="index.html">Ведьмак<span>3.</span></a>
+        <div class="header-right">
+            <nav><a href="index.html">Главная</a><a href="characters.html" aria-current="page">Персонажи</a><a href="world.html">Мир</a></nav>
+            <div class="settings-wrap">
+    <button class="gear" onclick="toggleSettings()" aria-label="Настройки" title="Настройки">
+        <svg viewBox="0 0 24 24"><path d="M12 15.5A3.5 3.5 0 1 1 12 8.5a3.5 3.5 0 0 1 0 7zm7.43-2.53c.04-.32.07-.64.07-.97s-.03-.66-.07-.97l2.11-1.65a.5.5 0 0 0 .12-.64l-2-3.46a.5.5 0 0 0-.61-.22l-2.49 1a7.3 7.3 0 0 0-1.69-.98l-.38-2.65A.49.49 0 0 0 14 2h-4a.49.49 0 0 0-.49.42l-.38 2.65c-.61.25-1.17.59-1.69.98l-2.49-1a.5.5 0 0 0-.61.22l-2 3.46a.5.5 0 0 0 .12.64l2.11 1.65c-.04.31-.07.64-.07.97s.03.65.07.97l-2.11 1.65a.5.5 0 0 0-.12.64l2 3.46c.14.25.42.34.61.22l2.49-1c.52.39 1.08.73 1.69.98l.38 2.65c.05.24.25.42.49.42h4c.24 0 .44-.18.49-.42l.38-2.65c.61-.25 1.17-.59 1.69-.98l2.49 1c.23.09.47 0 .61-.22l2-3.46a.5.5 0 0 0-.12-.64l-2.11-1.65z"/></svg>
+    </button>
+    <div class="settings-panel" id="settingsPanel" hidden>
+        <h4>Фон страницы</h4>
+        <div class="swatches">
+            <button class="swatch" style="background:#f7f6f2" onclick="setBackground('#f7f6f2')" title="Кремовый"></button>
+            <button class="swatch" style="background:#eef0e9" onclick="setBackground('#eef0e9')" title="Зелёный"></button>
+            <button class="swatch" style="background:#f3ece2" onclick="setBackground('#f3ece2')" title="Тёплый"></button>
+            <button class="swatch" style="background:#e8ebee" onclick="setBackground('#e8ebee')" title="Холодный"></button>
+            <button class="swatch" style="background:#f2e8e8" onclick="setBackground('#f2e8e8')" title="Румяный"></button>
+            <button class="swatch" style="background:#26221f" onclick="setBackground('#26221f')" title="Тёмный"></button>
+        </div>
+        <h4>Дата</h4>
+        <button onclick="showDate()">Показать дату</button>
+        <h4>Прокрутка</h4>
+        <label><input type="checkbox" onchange="toggleAutoScroll(this)"> Автопрокрутка</label>
+        <p class="settings-hint">Через 5 секунд бездействия страница начнёт прокручиваться. Любое действие — прокрутка останавливается.</p>
+    </div>
+</div>
+        </div>
+    </header>
+</div>
+<div class="wrap">
+    <div class="intro" id="top" style="padding:54px 0 35px">
+        <p class="eyebrow">Ведьмак 3 · Персонажи</p>
+        <h1>Герои саги.</h1>
+        <div class="anchors">
+            <a href="#witcher">Геральт ↓</a>
+            <a href="#ciri">Цири ↓</a>
+            <a href="#yen">Йеннифэр ↓</a>
+            <a href="#triss">Трисс ↓</a>
+        </div>
+    </div>
+
+    <div class="section clearfix" id="witcher">
+        <p class="eyebrow">01 · Ведьмак</p>
+        <h2>Геральт из Ривии</h2>
+        <img src="images/character.svg" alt="Портрет Геральта" class="float-right">
+        <p>Ведьмак — мутант, тренировавшийся с детства для охоты на монстров в школе Каэр Морхен.
+        Мастер двух мечей, заклинаний и алхимии. Известен как «Белый Волк» и «Ривиец».</p>
+        <p>Несмотря на репутацию бездушного убийцы, имеет собственное представление о чести
+        и часто оказывается вовлечён в события, меняющие судьбы всего континента.</p>
+        <h3>Характерные черты</h3>
+        <ul>
+            <li>Сдержанность и сухой юмор</li>
+            <li>Мастерское владение двумя мечами</li>
+            <li>Приверженность «меньшему злу»</li>
+        </ul>
+    </div>
+
+    <div class="section clearfix" id="ciri">
+        <p class="eyebrow">02 · Лев</p>
+        <h2>Цирилла (Цири)</h2>
+        <img src="images/wolf.svg" alt="Медальон Школы Волка" class="float-left">
+        <p>Приёмная дочь Геральта, обладающая древней силой источания — способностью менять
+        облик и управлять пространством. Ключевая фигура в пророчестве Иссии и главная цель Дикой Охоты.</p>
+        <p>Её характер и решения во многом определяют финал истории: игра имеет несколько концовок,
+        и все они зависят от отношения Цири к миру.</p>
+    </div>
+
+    <div class="section" id="yen">
+        <p class="eyebrow">03 · Чародейка</p>
+        <h2>Йеннифэр из Венгерберга</h2>
+        <p>Чародейка, любовь Геральта. Владеет могущественной магией хаоса. Связана с Цири
+        как её крёстная. Судьба Йеннифэр — одна из главных развилок сюжета: выбор игрока
+        может открыть или закрыть лучшую концовку.</p>
+    </div>
+
+    <div class="section" id="triss">
+        <p class="eyebrow">04 · Чародейка</p>
+        <h2>Трисс Меригольд</h2>
+        <p>Чародейка-бунтарь с восточными корнями. Сопровождает Геральта в поисках Цири,
+        участвует в событиях Новиграда и стоит за организацией, скрывающей беженцев.</p>
+        <p class="sources">Подробнее: <a href="https://witcher.fandom.com" target="_blank">Вики вселенной Ведьмака</a> (внешняя).</p>
+        <div class="anchors" style="margin-top:20px">
+            <a href="world.html">Мир игры →</a>
+            <a href="index.html">← Главная</a>
+        </div>
+    </div>
+</div>
+<div class="wrap">
+    <footer>
+        <span>Артем Лазарев · ИСТбд-33</span>
+        <span>Ведьмак 3: Дикая Охота · 2026</span>
+    </footer>
+</div><a href="#top" class="to-top" id="toTop" aria-label="Наверх" title="Наверх">↑</a>
+<script>var BASE_TITLE = 'Персонажи — Ведьмак 3';</script>
+<script src="script.js"></script>
+</body>
+</html>

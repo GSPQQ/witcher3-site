@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Мир игры Ведьмак 3: Дикая Охота — регионы, локации и интересные места">
+    <meta name="keywords" content="Велен, Новиград, Скеллиге, локации Ведьмак">
+    <meta name="author" content="Артем Лазарев">
+    <title>Мир — Ведьмак 3</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+    <header>
+        <a class="brand" href="index.html">Ведьмак<span>3.</span></a>
+        <div class="header-right">
+            <nav><a href="index.html">Главная</a><a href="characters.html">Персонажи</a><a href="world.html" aria-current="page">Мир</a></nav>
+            <div class="settings-wrap">
+    <button class="gear" onclick="toggleSettings()" aria-label="Настройки" title="Настройки">
+        <svg viewBox="0 0 24 24"><path d="M12 15.5A3.5 3.5 0 1 1 12 8.5a3.5 3.5 0 0 1 0 7zm7.43-2.53c.04-.32.07-.64.07-.97s-.03-.66-.07-.97l2.11-1.65a.5.5 0 0 0 .12-.64l-2-3.46a.5.5 0 0 0-.61-.22l-2.49 1a7.3 7.3 0 0 0-1.69-.98l-.38-2.65A.49.49 0 0 0 14 2h-4a.49.49 0 0 0-.49.42l-.38 2.65c-.61.25-1.17.59-1.69.98l-2.49-1a.5.5 0 0 0-.61.22l-2 3.46a.5.5 0 0 0 .12.64l2.11 1.65c-.04.31-.07.64-.07.97s.03.65.07.97l-2.11 1.65a.5.5 0 0 0-.12.64l2 3.46c.14.25.42.34.61.22l2.49-1c.52.39 1.08.73 1.69.98l.38 2.65c.05.24.25.42.49.42h4c.24 0 .44-.18.49-.42l.38-2.65c.61-.25 1.17-.59 1.69-.98l2.49 1c.23.09.47 0 .61-.22l2-3.46a.5.5 0 0 0-.12-.64l-2.11-1.65z"/></svg>
+    </button>
+    <div class="settings-panel" id="settingsPanel" hidden>
+        <h4>Фон страницы</h4>
+        <div class="swatches">
+            <button class="swatch" style="background:#f7f6f2" onclick="setBackground('#f7f6f2')" title="Кремовый"></button>
+            <button class="swatch" style="background:#eef0e9" onclick="setBackground('#eef0e9')" title="Зелёный"></button>
+            <button class="swatch" style="background:#f3ece2" onclick="setBackground('#f3ece2')" title="Тёплый"></button>
+            <button class="swatch" style="background:#e8ebee" onclick="setBackground('#e8ebee')" title="Холодный"></button>
+            <button class="swatch" style="background:#f2e8e8" onclick="setBackground('#f2e8e8')" title="Румяный"></button>
+            <button class="swatch" style="background:#26221f" onclick="setBackground('#26221f')" title="Тёмный"></button>
+        </div>
+        <h4>Дата</h4>
+        <button onclick="showDate()">Показать дату</button>
+        <h4>Прокрутка</h4>
+        <label><input type="checkbox" onchange="toggleAutoScroll(this)"> Автопрокрутка</label>
+        <p class="settings-hint">Через 5 секунд бездействия страница начнёт прокручиваться. Любое действие — прокрутка останавливается.</p>
+    </div>
+</div>
+        </div>
+    </header>
+</div>
+<div class="wrap">
+    <div class="intro" id="top" style="padding:54px 0 35px">
+        <p class="eyebrow">Ведьмак 3 · Мир игры</p>
+        <h1>Регионы и локации.</h1>
+        <div class="anchors">
+            <a href="#regions">Регионы ↓</a>
+            <a href="#places">Интересные места ↓</a>
+        </div>
+    </div>
+
+    <div class="section clearfix" id="regions">
+        <p class="eyebrow">01 · Регионы</p>
+        <h2>Карта мира</h2>
+        <img src="images/map.svg" alt="Карта регионов" class="float-left">
+        <div class="table-scroll">
+        <table>
+            <caption>Регионы мира</caption>
+            <thead><tr><th>Регион</th><th>Описание</th><th>Опасность</th></tr></thead>
+            <tbody>
+                <tr><td>Велен</td><td>Южный регион с политическими интригами</td><td>низкая</td></tr>
+                <tr><td>Новиград</td><td>Свободный город-государство, «жемчужина Севера»</td><td>высокая</td></tr>
+                <tr><td>Северные королевства</td><td>Территории, оккупированные Нильфгаардом</td><td>средняя</td></tr>
+                <tr><td>Скеллиге</td><td>Архипелаг викингов (DLC «Кровь и вино»)</td><td>очень высокая</td></tr>
+            </tbody>
+        </table>
+        </div>
+        <p>Каждый регион — отдельный «полигон» с своими заказами, контрактами на монстров
+        и тайниками. Новиград считается лучшим городом за всю историю игр RPG-жанра.</p>
+    </div>
+
+    <div class="section" id="places">
+        <p class="eyebrow">02 · Места</p>
+        <h2>Интересные места</h2>
+        <img src="images/wolf.svg" alt="Медальон Школы Волка" class="no-float">
+        <ul>
+            <li><b>Белый сад</b> — место встречи Геральта, Цири и Йеннифэр</li>
+            <li><b>Ужасный холм</b> — одно из самых страшных мест игры</li>
+            <li><b>Корво Блоу</b> — деревня охотников на монстров</li>
+            <li><b>Архипелаг Скеллиге</b> — суровые острова викингов</li>
+        </ul>
+        <p class="sources">Источник: <a href="https://witcher.fandom.com" target="_blank">Вики вселенной Ведьмака</a> (внешняя).</p>
+        <div class="anchors" style="margin-top:20px">
+            <a href="characters.html">Персонажи →</a>
+            <a href="index.html">← Главная</a>
+        </div>
+    </div>
+</div>
+<div class="wrap">
+    <footer>
+        <span>Артем Лазарев · ИСТбд-33</span>
+        <span>Ведьмак 3: Дикая Охота · 2026</span>
+    </footer>
+</div><a href="#top" class="to-top" id="toTop" aria-label="Наверх" title="Наверх">↑</a>
+<script>var BASE_TITLE = 'Мир — Ведьмак 3';</script>
+<script src="script.js"></script>
+</body>
+</html>

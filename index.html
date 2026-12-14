@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Информационный сайт об игре Ведьмак 3: Дикая Охота — сюжет, особенности и издания">
+    <meta name="keywords" content="Ведьмак 3, Дикая Охота, CD Projekt Red, RPG">
+    <meta name="author" content="Артем Лазарев">
+    <title>Главная — Ведьмак 3</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+    <header>
+        <a class="brand" href="index.html">Ведьмак<span>3.</span></a>
+        <div class="header-right">
+            <nav><a href="index.html" aria-current="page">Главная</a><a href="characters.html">Персонажи</a><a href="world.html">Мир</a></nav>
+            <div class="settings-wrap">
+    <button class="gear" onclick="toggleSettings()" aria-label="Настройки" title="Настройки">
+        <svg viewBox="0 0 24 24"><path d="M12 15.5A3.5 3.5 0 1 1 12 8.5a3.5 3.5 0 0 1 0 7zm7.43-2.53c.04-.32.07-.64.07-.97s-.03-.66-.07-.97l2.11-1.65a.5.5 0 0 0 .12-.64l-2-3.46a.5.5 0 0 0-.61-.22l-2.49 1a7.3 7.3 0 0 0-1.69-.98l-.38-2.65A.49.49 0 0 0 14 2h-4a.49.49 0 0 0-.49.42l-.38 2.65c-.61.25-1.17.59-1.69.98l-2.49-1a.5.5 0 0 0-.61.22l-2 3.46a.5.5 0 0 0 .12.64l2.11 1.65c-.04.31-.07.64-.07.97s.03.65.07.97l-2.11 1.65a.5.5 0 0 0-.12.64l2 3.46c.14.25.42.34.61.22l2.49-1c.52.39 1.08.73 1.69.98l.38 2.65c.05.24.25.42.49.42h4c.24 0 .44-.18.49-.42l.38-2.65c.61-.25 1.17-.59 1.69-.98l2.49 1c.23.09.47 0 .61-.22l2-3.46a.5.5 0 0 0-.12-.64l-2.11-1.65z"/></svg>
+    </button>
+    <div class="settings-panel" id="settingsPanel" hidden>
+        <h4>Фон страницы</h4>
+        <div class="swatches">
+            <button class="swatch" style="background:#f7f6f2" onclick="setBackground('#f7f6f2')" title="Кремовый"></button>
+            <button class="swatch" style="background:#eef0e9" onclick="setBackground('#eef0e9')" title="Зелёный"></button>
+            <button class="swatch" style="background:#f3ece2" onclick="setBackground('#f3ece2')" title="Тёплый"></button>
+            <button class="swatch" style="background:#e8ebee" onclick="setBackground('#e8ebee')" title="Холодный"></button>
+            <button class="swatch" style="background:#f2e8e8" onclick="setBackground('#f2e8e8')" title="Румяный"></button>
+            <button class="swatch" style="background:#26221f" onclick="setBackground('#26221f')" title="Тёмный"></button>
+        </div>
+        <h4>Дата</h4>
+        <button onclick="showDate()">Показать дату</button>
+        <h4>Прокрутка</h4>
+        <label><input type="checkbox" onchange="toggleAutoScroll(this)"> Автопрокрутка</label>
+        <p class="settings-hint">Через 5 секунд бездействия страница начнёт прокручиваться. Любое действие — прокрутка останавливается.</p>
+    </div>
+</div>
+        </div>
+    </header>
+</div>
+<div class="wrap">
+    <div class="intro" id="top">
+        <p class="eyebrow">CD Projekt Red · 2014 · Action-RPG</p>
+        <h1>Ведьмак 3:<br>Дикая Охота.</h1>
+        <p class="lead">Третья часть легендарной RPG-серии и завершение саги о Геральте из Ривии.
+        Мой учебный сайт для дисциплины Интернет-программирование — лабораторная работа №2.</p>
+        <a class="button primary" href="characters.html">Персонажи игры ↗</a>
+    </div>
+
+    <div class="section">
+        <div class="section-head"><h2>Разделы сайта</h2></div>
+        <div class="cards">
+            <a class="card" href="#about">
+                <img src="images/cover.svg" alt="Обложка игры Ведьмак 3">
+                <span class="number">01</span>
+                <h3>Обзор игры</h3>
+                <p>Сюжет, особенности и издания.</p>
+            </a>
+            <a class="card" href="characters.html">
+                <img src="images/character.svg" alt="Портрет Геральта">
+                <span class="number">02</span>
+                <h3>Персонажи</h3>
+                <p>Геральт, Цири, Йеннифэр, Трисс.</p>
+            </a>
+            <a class="card" href="world.html">
+                <img src="images/map.svg" alt="Карта мира игры">
+                <span class="number">03</span>
+                <h3>Мир игры</h3>
+                <p>Регионы и интересные места.</p>
+            </a>
+        </div>
+    </div>
+
+    <div class="section clearfix" id="about">
+        <p class="eyebrow">01 · Обзор</p>
+        <h2>Обзор игры</h2>
+        <img src="images/cover.svg" alt="Обложка игры Ведьмак 3" class="float-right">
+        <p><b>Ведьмак 3: Дикая Охота</b> (англ. <i>The Witcher 3: Wild Hunt</i>) — компьютерная
+        ролевая игра в жанре action-RPG, разработанная студией
+        <a href="https://cdprojekt.com" target="_blank">CD Projekt Red</a> и выпущенная в 2014 году.
+        Игра получила множество наград, включая «Игру года» на The Game Awards 2015.</p>
+        <p>Это третья часть серии и завершение саги о Геральте из Ривии по книгам
+        <a href="https://ru.wikipedia.org/wiki/Ведьмак_(серия_книг)" target="_blank">Анджея Сапковского</a>.</p>
+        <h3>Краткие сведения</h3>
+        <ul>
+            <li>Жанр: action-RPG, открытый мир</li>
+            <li>Разработчик: CD Projekt Red</li>
+            <li>Дата выхода: 19 мая 2014</li>
+            <li>Движок: REDengine 3</li>
+        </ul>
+    </div>
+
+    <div class="section clearfix" id="plot">
+        <p class="eyebrow">02 · Сюжет</p>
+        <h2>Сюжет</h2>
+        <img src="images/map.svg" alt="Карта мира игры" class="float-left">
+        <p>Геральт из Ривии продолжает поиски своей приёмной дочери Цири. По её следам он попадает
+        в мир, охваченный войной, где главную угрозу представляет Дикая Охота — призрачные всадники,
+        преследующие сущность из древнего пророчества.</p>
+        <p>Мир игры открыт для исследования: решения игрока влияют на судьбу персонажей и концовки.</p>
+        <h3>Ключевые темы</h3>
+        <ol>
+            <li>Поиск Цири и выполнение пророчества</li>
+            <li>Конфликт рас: люди, эльфы, гномы</li>
+            <li>Моральный выбор — нет «абсолютно правильного» ответа</li>
+        </ol>
+        <img src="images/wolf.svg" alt="Медальон Школы Волка" class="no-float">
+    </div>
+
+    <div class="section" id="editions">
+        <p class="eyebrow">03 · Издания</p>
+        <h2>Издания игры</h2>
+        <div class="table-scroll">
+        <table>
+            <caption>Сравнение изданий</caption>
+            <thead><tr><th>Издание</th><th>Год</th><th>Содержимое</th></tr></thead>
+            <tbody>
+                <tr><td>Стандартное</td><td>2014</td><td>Базовая игра</td></tr>
+                <tr><td>Complete Edition</td><td>2016</td><td>Игра + все DLC, включая «Кровь и вино»</td></tr>
+                <tr><td>«Дикие гонки»</td><td>2015</td><td>Бесплатное DLC с режимом гонок</td></tr>
+            </tbody>
+        </table>
+        </div>
+        <h3>Полезные ссылки</h3>
+        <ul class="sources">
+            <li><a href="https://ru.thewitcher.com" target="_blank">Официальный сайт игры</a> (внешняя)</li>
+            <li><a href="https://ru.wikipedia.org/wiki/Ведьмак_3:_Дикая_Охота" target="_blank">Статья в Википедии</a> (внешняя)</li>
+            <li><a href="characters.html">Персонажи →</a> (внутренняя)</li>
+            <li><a href="world.html">Мир игры →</a> (внутренняя)</li>
+        </ul>
+    </div>
+</div>
+<div class="wrap">
+    <footer>
+        <span>Артем Лазарев · ИСТбд-33</span>
+        <span>Ведьмак 3: Дикая Охота · 2026</span>
+    </footer>
+</div><a href="#top" class="to-top" id="toTop" aria-label="Наверх" title="Наверх">↑</a>
+<script>var BASE_TITLE = 'Главная — Ведьмак 3';</script>
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,7 @@
+<svg viewBox="0 0 320 260" xmlns="http://www.w3.org/2000/svg">
+<rect width="320" height="260" fill="#e9e5d8"/>
+<path d="M30 200 Q100 130 170 155 T295 110" fill="none" stroke="#7a3b2e" stroke-width="3" stroke-dasharray="8 6"/>
+<circle cx="30" cy="200" r="9" fill="#26221f"/><circle cx="295" cy="110" r="9" fill="#7a3b2e"/>
+<text x="22" y="230" fill="#26221f" font-size="13" font-family="Arial">Белый сад</text>
+<text x="222" y="98" fill="#26221f" font-size="13" font-family="Arial">Новиград</text>
+<path d="M60 70 L90 55 L110 75 L85 90 Z" fill="#c9c2b0"/><path d="M200 190 L240 175 L260 200 L215 215 Z" fill="#c9c2b0"/></svg>
