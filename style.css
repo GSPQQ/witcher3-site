@@ -115,3 +115,7 @@ table{font-size:12px}
 .settings-panel{right:-8px;width:240px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* Портреты персонажей — показывать целиком, без обрезки */
+img.float-left.portrait,img.float-right.portrait{width:280px;height:auto;margin-bottom:15px}
+@media(max-width:700px){img.float-left.portrait,img.float-right.portrait{width:44%;height:auto}}
