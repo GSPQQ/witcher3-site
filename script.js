@@ -25,6 +25,8 @@ document.addEventListener('click', function(e){
 // ===== Скрипт 2: выбор цвета фона =====
 function setBackground(color){
     document.body.style.backgroundColor = color;
+    // Сохраняем выбор, чтобы фон не сбрасывался при переходе между страницами
+    try { localStorage.setItem('witcher-bg', color); } catch(e) {}
     // Если фон тёмный — автоматически включаем тёмную тему (светлый текст)
     var r = parseInt(color.slice(1,3), 16);
     var g = parseInt(color.slice(3,5), 16);
@@ -32,6 +34,19 @@ function setBackground(color){
     var luminance = (r*299 + g*587 + b*114) / 1000;
     document.body.classList.toggle('dark', luminance < 128);
 }
+
+// ===== Восстановление сохранённого фона при загрузке страницы =====
+(function(){
+    var saved = null;
+    try { saved = localStorage.getItem('witcher-bg'); } catch(e) {}
+    if (!saved) return;
+    function applySaved(){ setBackground(saved); }
+    if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', applySaved);
+    } else {
+        applySaved();
+    }
+})();
 
 // ===== Скрипт 3: текущая дата в pop-up =====
 function showDate(){
